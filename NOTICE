@@ -1,0 +1,25 @@
+AegisWaveFormer — Passive Urban Airspace Shield
+Copyright 2026 Mustafa Mert Yigit
+Department of Computer Engineering, Adana Alparslan Turkes Science and Technology University
+
+This product includes software developed by Mustafa Mert Yigit for the
+AegisWaveFormer Q1 passive RF threat recognition, calibrated open-set OOD
+detection, and NLOS-resilient passive urban sensor fusion framework.
+
+Per Section 4(d) of the Apache License, Version 2.0, any redistribution or
+derivative work must retain a readable copy of this NOTICE file.
+
+Academic Citation & Attribution Notice:
+If you use this codebase, ONNX artifacts, benchmark suite, or simulation
+modules in academic or technical work, please cite both the Q1 research
+manuscript and the foundational archival software release:
+
+1) Q1 Research Manuscript / Preprint (CC BY-NC-ND 4.0 on Zenodo):
+   Mustafa Mert Yigit, "AegisWaveFormer: Physics-Informed Multi-Branch RF
+   Threat Recognition, Calibrated Open-Set Detection, and Resilient Passive
+   Urban Sensor Fusion," 2026. DOI: 10.5281/zenodo.24648604 (https://zenodo.org/records/24648604)
+
+2) Prior Archival Software Release (v3.3):
+   Mustafa Mert Yigit, "AegisWaveFormer v3.3: Physics-Guided Four-Branch
+   Conformer and Non-Oracle Passive Urban Shield," 2026.
+   DOI: 10.5281/zenodo.24603690

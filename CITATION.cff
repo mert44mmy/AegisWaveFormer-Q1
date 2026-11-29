@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, ONNX models, or benchmarks in your research or engineering work, please cite both the Q1 manuscript and the software release below."
+title: "AegisWaveFormer (Q1 Archival Release — KALKAN-PASIF)"
+type: software
+authors:
+  - family-names: "Yigit"
+    given-names: "Mustafa Mert"
+    affiliation: "Department of Computer Engineering, Adana Alparslan Turkes Science and Technology University"
+version: "4.0-Q1"
+date-released: "2026-11-29"
+license: Apache-2.0
+keywords:
+  - "passive radar"
+  - "electronic support measures"
+  - "automatic modulation classification"
+  - "open-set recognition"
+  - "out-of-distribution detection"
+  - "conformal prediction"
+  - "NLOS TDOA localization"
+  - "counter-UAS"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Yigit"
+      given-names: "Mustafa Mert"
+      affiliation: "Department of Computer Engineering, Adana Alparslan Turkes Science and Technology University"
+  title: "AegisWaveFormer: Physics-Informed Multi-Branch RF Threat Recognition, Calibrated Open-Set Detection, and Resilient Passive Urban Sensor Fusion"
+  year: 2026
+  doi: "10.5281/zenodo.24648604"
+  url: "https://zenodo.org/records/24648604"
+  notes: "Zenodo Preprint (CC BY-NC-ND 4.0); Concept DOI: 10.5281/zenodo.24648603"
+references:
+  - type: software
+    authors:
+      - family-names: "Yigit"
+        given-names: "Mustafa Mert"
+    title: "AegisWaveFormer v3.3: Physics-Guided Four-Branch Conformer and Non-Oracle Passive Urban Shield"
+    year: 2026
+    doi: "10.5281/zenodo.24603690"
